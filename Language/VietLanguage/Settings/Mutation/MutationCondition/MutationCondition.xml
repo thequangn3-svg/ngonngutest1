@@ -1,0 +1,448 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="MutationCondition_Debug">
+			<DisplayName>Cảm Giác Mất Mát</DisplayName>
+			<Desc>Ý nghĩa chưa rõ…………</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_1">
+			<DisplayName>Ăn Bất Kỳ Vật Phẩm Nào</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 49 vật phẩm ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_2">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 124 vật phẩm ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_3">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 99 vật phẩm bậc 7 trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_4">
+			<DisplayName>Tiêu Thụ Vật Phẩm Với Thẻ Cụ Thể</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 36 loại thực phẩm ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_5">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ bất kỳ loại thực phẩm nào 81 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_6">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 10 loại thực phẩm khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_7">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 3 loại thực phẩm thuộc tính thổ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_8">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 5 loại thực phẩm thuộc tính thổ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_9">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 8 loại thực phẩm thuộc tính thổ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_10">
+			<DisplayName>Tiêu Thụ Vật Phẩm Thuộc Tính Kim</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 3 vật phẩm thuộc tính kim</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_11">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ vật phẩm thuộc tính kim 7 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_12">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 5 vật phẩm thuộc tính kim khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_13">
+			<DisplayName>Tiêu Thụ Vật Phẩm Thuộc Tính Mộc</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 21 vật phẩm thuộc tính mộc</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_14">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 55 vật phẩm thuộc tính mộc</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_15">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 7 loại thuốc thuộc tính mộc khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_16">
+			<DisplayName>Tiêu thụ vật phẩm thuộc tính thủy</DisplayName>
+			<Desc>Một đệ tử tiêu thụ 5 vật phẩm thuộc tính Thủy bậc 2 (hoặc cao hơn) trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_17">
+			<Desc>Một đệ tử tiêu thụ 16 vật phẩm thuộc tính Thủy bậc 3 trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_18">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 7 loại Thuốc thuộc tính Thủy khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_19">
+			<DisplayName>Tiêu Thụ Vật Phẩm Thuộc Tính Hỏa</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ vật phẩm thuộc tính hỏa 5 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_20">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 16 vật phẩm thuộc tính Hỏa</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_21">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 7 vật phẩm thuộc tính Hỏa khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_22">
+			<DisplayName>Tiêu Thụ Vật Phẩm Thuộc Tính Thổ</DisplayName>
+			<Desc>Một đệ tử tiêu thụ 10 vật phẩm thuộc tính Thổ bậc 2 trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_23">
+			<Desc>Một đệ tử tiêu thụ 30 vật phẩm thuộc tính Thổ bậc 3 (hoặc cao hơn) trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_24">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 7 loại thuốc thuộc tính Thổ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_25">
+			<DisplayName>Tiêu thụ vật phẩm không thuộc tính</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 30 vật phẩm không thuộc tính</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_26">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 99 vật phẩm không thuộc tính</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Eat_27">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 4 vật phẩm thuộc tính Không Xác Định khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_1">
+			<DisplayName>Cả Tông Môn Ăn Bất Kỳ Vật Phẩm Nào</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 500 vật phẩm bất kỳ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_2">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 1000 vật phẩm bất kỳ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_3">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 100 vật phẩm độc đáo</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_4">
+			<DisplayName>Cả Tông Môn Ăn Bất Kỳ Thực Phẩm Nào</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 400 loại thực phẩm bất kỳ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_5">
+			<DisplayName>Cả Tông Môn Ăn Bất Kỳ Thực Phẩm Nào</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 800 loại thực phẩm bất kỳ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_6">
+			<Desc>Một đệ tử đơn lẻ tiêu thụ 12 loại thực phẩm khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_7">
+			<DisplayName>Cả Tông Môn Ăn Vật Phẩm Thuộc Tính Kim</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 30 vật phẩm thuộc tính Kim,</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_8">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 80 vật phẩm thuộc tính Kim</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_9">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 10 vật phẩm thuộc tính Kim khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_10">
+			<DisplayName>Cả Tông Môn Tiêu Thụ Thuốc Thuộc Tính Mộc</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 30 loại thuốc thuộc tính Mộc,</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_11">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 80 loại thuốc thuộc tính Mộc</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_12">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 10 loại thuốc thuộc tính Mộc khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_13">
+			<DisplayName>Cả Tông Môn Tiêu Thụ Thuốc Thuộc Tính Thủy</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 30 Viên Thuốc thuộc tính Thủy</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_14">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 80 Viên Thuốc thuộc tính Thủy</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_15">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 10 loại thuốc thuộc tính Thủy khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_16">
+			<DisplayName>Cả Tông Môn Tiêu Thụ Vật Phẩm Thuộc Tính Hỏa</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 30 Vật Phẩm thuộc tính Hỏa</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_17">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 80 vật phẩm thuộc tính Hỏa</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_18">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 10 vật phẩm thuộc tính Hỏa khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_19">
+			<DisplayName>Cả Tông Môn Tiêu Thụ Thuốc Thuộc Tính Thổ</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 30 Loại Thuốc thuộc tính Thổ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_20">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 80 loại thuốc thuộc tính Thổ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_21">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 10 vật phẩm thuộc tính Thổ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_22">
+			<DisplayName>Cả Tông Môn Tiêu Thụ Vật Phẩm Không Thuộc Tính</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 300 Vật Phẩm không thuộc tính</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_23">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ tổng cộng 800 Vật Phẩm Không Xác Định</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Eat_24">
+			<Desc>Các đệ tử tông môn cùng nhau tiêu thụ 7 vật phẩm không thuộc tính khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_BrokenNeck_1">
+			<DisplayName>Đột Phá</DisplayName>
+			<Desc>Một đệ tử đơn lẻ hoàn thành Luyện Khí (Foundation Training)</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_BrokenNeck_2">
+			<Desc>Một đệ tử đơn lẻ kết thành Kim Đan</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_BrokenNeck_3">
+			<Desc>Một đệ tử đơn lẻ đột phá lên Nguyên Anh kỳ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_BrokenNeck_1">
+			<DisplayName>Đột Phá Toàn Cục</DisplayName>
+			<Desc>Các đệ tử tông môn cùng nhau Trúc Cơ tổng cộng 3 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_BrokenNeck_2">
+			<Desc>Các đệ tử tông môn cùng nhau đột phá Kim Đan tổng cộng 3 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_BrokenNeck_3">
+			<Desc>Các đệ tử tông môn cùng nhau đạt đến Nguyên Anh kỳ tổng cộng 3 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_JustTalkJH_1">
+			<DisplayName>Trò Chuyện</DisplayName>
+			<Desc>Tông môn hoàn thành trò chuyện với 10 nhân vật khác nhau.</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_JustTalkJH_2">
+			<Desc>Tông môn hoàn thành trò chuyện với 20 nhân vật khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_JustTalkJH_3">
+			<Desc>Tông môn hoàn thành trò chuyện với 30 nhân vật khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_UnlockJHHeart_1">
+			<DisplayName>Trò Chuyện</DisplayName>
+			<Desc>Tông môn đã trò chuyện tích lũy với 3 nhân vật độc đáo, phá vỡ phòng tuyến tinh thần của họ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_UnlockJHHeart_2">
+			<Desc>Tông môn cùng nhau trò chuyện với 8 nhân vật khác nhau và phá vỡ phòng tuyến tinh thần của họ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_UnlockJHHeart_3">
+			<Desc>Tông môn cùng nhau trò chuyện với 24 nhân vật khác nhau và phá vỡ phòng tuyến tinh thần của họ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_InviteJH_1">
+			<DisplayName>Mời</DisplayName>
+			<Desc>Tông môn đã mời tích lũy 3 người phàm đến thăm tông môn</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_InviteJH_2">
+			<Desc>Tông môn đã mời 12 người bình thường đến thăm</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_InviteJH_3">
+			<Desc>Tông môn đã mời 3 tu sĩ Kết Đan kỳ trở lên đến thăm</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_InviteJH_4">
+			<Desc>Tông môn đã mời 10 tu sĩ Kim Đan kỳ trở lên đến thăm</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_InviteJH_5">
+			<Desc>Tông Môn Đã Mời 1 tu sĩ Luyện Khí hoặc cao hơn đến thăm</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SendGiftToJH_1">
+			<DisplayName>Tặng Quà</DisplayName>
+			<Desc>Tông Môn tặng bất kỳ vật phẩm nào cho 3 tu sĩ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SendGiftToJH_2">
+			<Desc>Tông Môn đã tặng bất kỳ vật phẩm nào cho 12 tu sĩ khác nhau</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SendGiftToJH_3">
+			<Desc>Tông môn đã tặng quà cho 36 tu sĩ độc đáo</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_1">
+			<DisplayName>Tích Lũy Thiền Định Cá Nhân Của Một Đệ Tử</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tích lũy 3 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_2">
+			<Desc>Một đệ tử đơn lẻ tích lũy 12 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_3">
+			<Desc>Một đệ tử đơn lẻ tích lũy 36 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_4">
+			<DisplayName>Số Lần Thiền Định Toàn Thời Gian Của Một Đệ Tử Đơn Lẻ</DisplayName>
+			<Desc>Một đệ tử đơn lẻ thiền định liên tục trong 12 giờ</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_5">
+			<Desc>Một đệ tử đơn lẻ thiền định liên tục trong 30 giờ</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_DaZuo_6">
+			<Desc>Một đệ tử đơn lẻ thiền định liên tục trong 30 ngày</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_DaZuo_1">
+			<DisplayName>Tích Lũy Thiền Định Của Tông Môn</DisplayName>
+			<Desc>Tông môn tích lũy 30 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_DaZuo_2">
+			<Desc>Tông môn tích lũy 120 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_DaZuo_3">
+			<Desc>Tông môn tích lũy 360 ngày thiền định</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Sleep_1">
+			<DisplayName>Ngủ Cá Nhân</DisplayName>
+			<Desc>Một đệ tử đơn lẻ hoàn thành 5 lần ngủ đủ giấc trên giường</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Sleep_2">
+			<Desc>Một đệ tử đơn lẻ hoàn thành 20 lần ngủ đủ giấc trên giường</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Sleep_4">
+			<Desc>Một đệ tử đơn lẻ tích lũy 12 giờ ngủ trên mặt đất</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Sleep_5">
+			<Desc>Một đệ tử đơn lẻ tích lũy 36 giờ ngủ trên mặt đất</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Sleep_6">
+			<Desc>Một đệ tử đơn lẻ tích lũy 180 giờ ngủ trên mặt đất</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Sleep_1">
+			<DisplayName>Tích Lũy Ngủ Của Tông Môn</DisplayName>
+			<Desc>Khi tông môn tích lũy 120 giờ ngủ</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Sleep_2">
+			<Desc>Khi tông môn tích lũy 360 giờ ngủ</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_1">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử được tỏ tình một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_2">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử đơn lẻ được tỏ tình 3 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_3">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tỏ tình một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_4">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tỏ tình ba lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_5">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử đơn lẻ tỏ tình một lần và thành công</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Love_6">
+			<DisplayName>Tình Yêu</DisplayName>
+			<Desc>Một đệ tử đơn lẻ nhận được lời tỏ tình và chấp nhận</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Damage_1">
+			<DisplayName>Bị Thương</DisplayName>
+			<Desc>Một đệ tử đơn lẻ bị bất kỳ thương tích nhẹ nào 5 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Damage_2">
+			<Desc>Một đệ tử đơn lẻ chịu 10 thương tích nhẹ</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Damage_3">
+			<Desc>Một đệ tử đơn lẻ bị thương nhẹ xương một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Damage_4">
+			<Desc>Một đệ tử đơn lẻ bị thương nhẹ xương 3 lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Damage_5">
+			<Desc>Một đệ tử đơn lẻ bị thương nặng xương một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_1">
+			<DisplayName>Danh Tiếng Tông Môn</DisplayName>
+			<Desc>Điểm danh tiếng của tông môn vượt quá 5000</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_2">
+			<Desc>Điểm danh tiếng của tông môn vượt quá 20000</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_3">
+			<Desc>Điểm danh tiếng của tông môn vượt quá 180000</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_4">
+			<Desc>Danh tiếng của tông môn tăng 500 điểm trong một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_5">
+			<Desc>Danh tiếng của tông môn đạt 2000 điểm trong một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_SchoolScoreUp_6">
+			<Desc>Danh tiếng của tông môn tăng đạt 10000 điểm trong một lần</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_1">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Một đệ tử đơn lẻ giết 10 mục tiêu ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_2">
+			<Desc>Một đệ tử đơn lẻ giết 30 mục tiêu ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_3">
+			<Desc>Một đệ tử đơn lẻ giết 3 tu sĩ Kết Đan kỳ hoặc cao hơn</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_4">
+			<Desc>Một đệ tử đơn lẻ giết 5 tu sĩ Kim Đan kỳ hoặc cao hơn</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_5">
+			<Desc>Một đệ tử giết 15 mục tiêu Nguyên Anh kỳ hoặc cao hơn</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_6">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Một đệ tử đơn lẻ giết 3 quái vật</Desc>
+		</Text>
+		<Text Name="MutationCondition_One_Kill_7">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Một đệ tử đơn lẻ giết 5 quái thú Kim Đan kỳ trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_1">
+			<Desc>Tông môn cùng nhau giết 100 mục tiêu ngẫu nhiên</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_2">
+			<Desc>Tông môn tích lũy 300 lần giết bất kỳ mục tiêu nào</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_3">
+			<Desc>Tông môn giết 18 tu sĩ Kết Đan kỳ hoặc cao hơn</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_4">
+			<Desc>Tông môn giết 30 tu sĩ Kim Đan kỳ hoặc cao hơn</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_5">
+			<Desc>Tông môn cùng nhau giết 81 mục tiêu Nguyên Anh kỳ trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_6">
+			<Desc>Tông Môn cùng nhau giết 18 quái vật</Desc>
+		</Text>
+		<Text Name="MutationCondition_All_Kill_7">
+			<Desc>Tông Môn giết 30 quái vật Kim Đan kỳ trở lên</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_1">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 7 con thỏ, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_2">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 5 con sói, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_3">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 3 con gấu, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_4">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 7 con rùa, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_5">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 5 con hổ, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_6">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 5 con bò, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_7">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 7 con gà, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Kill_8">
+			<DisplayName>Giết</DisplayName>
+			<Desc>Giết 5 con rắn, lần sau gấp đôi</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_Sacrific_1">
+			<DisplayName>Hiến Tế Quái Thú</DisplayName>
+			<Desc>Hiến tế cho ma quỷ sẽ kích động cơn thịnh nộ của Điện Daemonia.</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_SchoolLevelUp_1">
+			<DisplayName>Danh Tiếng Tông Môn</DisplayName>
+			<Desc>Cấp độ danh tiếng của tông môn tăng thêm một cấp</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_All_BrokenNeck_1">
+			<DisplayName>Đột Phá Toàn Cục</DisplayName>
+			<Desc>Một đệ tử tông môn phi thăng</Desc>
+		</Text>
+		<Text Name="MutationCondition_Constant_One_Kill_1">
+			<Desc>Một đệ tử đơn lẻ giết một tu sĩ Kim Đan kỳ hoặc cao hơn</Desc>
+		</Text>
+	</List>
+</Texts>

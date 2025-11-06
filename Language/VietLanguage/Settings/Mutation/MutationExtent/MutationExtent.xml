@@ -1,0 +1,19 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Extent_Shallow">
+			<DisplayName>Biến Động</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn biến mất sau khi số lần kích hoạt của nó đã cạn.</Desc>
+			<ExpireDesc>{0} lần.</ExpireDesc>
+		</Text>
+		<Text Name="Mutation_Extent_Middle">
+			<DisplayName>Âm Dương</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn mờ dần sau 112 ngày.</Desc>
+			<ExpireDesc>{0} ngày.</ExpireDesc>
+		</Text>
+		<Text Name="Mutation_Extent_Deep">
+			<DisplayName>Vĩnh Cửu</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn vĩnh viễn có hiệu lực trong thế giới này.</Desc>
+			<ExpireDesc>Vĩnh Viễn</ExpireDesc>
+		</Text>
+	</List>
+</Texts>
